@@ -1,12 +1,7 @@
-parser
 * https://youtu.be/sB4eWQ0Tuvo?t=4367
-
-
 * https://github.com/rust-bakery/nom
 * https://www.jetbrains.com/mps/?utm_source=product&utm_medium=link&utm_campaign=TBA
-
 * https://blog.shrirambalaji.com/posts/resolving-rust-symbols/
-
 * https://www.reddit.com/r/rust/s/yhJmsiljjq
 * https://github.com/IUCompilerCourse/Essentials-of-Compilation
 * https://lunacookies.github.io/lang/
