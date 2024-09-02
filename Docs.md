@@ -27,4 +27,7 @@
 * https://alic.dev/blog/fast-lexing
 * https://maciej.codes/2020-04-19-stacking-luts-in-logos.html
 * https://craftinginterpreters.com/
-* https://github.com/reciperium/recipe-lang
+
+parser
+- https://github.com/reciperium/recipe-lang
+- https://crates.io/crates/winnow
