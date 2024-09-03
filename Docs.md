@@ -31,3 +31,6 @@
 parser
 - https://github.com/reciperium/recipe-lang
 - https://crates.io/crates/winnow
+
+runtime
+- https://github.com/oldrev/edgelink
