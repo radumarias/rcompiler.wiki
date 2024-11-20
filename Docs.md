@@ -27,6 +27,7 @@
 * https://alic.dev/blog/fast-lexing
 * https://maciej.codes/2020-04-19-stacking-luts-in-logos.html
 * https://craftinginterpreters.com/
+* https://youtu.be/Q2UDHY5as90?si=8hyPH-PvxmLYkAkB
 
 parser
 - https://github.com/reciperium/recipe-lang
